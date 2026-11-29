@@ -24,7 +24,7 @@ The modeling notebook reports the following test-set results for the tuned model
 | True positives / false positives | 121 / 22 |
 | False negatives / true negatives | 94 / 149,763 |
 
-The test set is highly imbalanced: 215 out of 150,000 transactions are labeled fraudulent. These results describe this synthetic dataset and should not be interpreted as evidence of real-world performance.
+The test set is highly imbalanced: 1490 out of 1,000,000 transactions are labeled fraudulent. These results describe this synthetic dataset and should not be interpreted as evidence of real-world performance.
 
 ## Repository layout
 
